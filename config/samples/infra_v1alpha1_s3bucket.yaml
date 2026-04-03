@@ -1,0 +1,9 @@
+apiVersion: infra.gomicroservicesrunner.in/v1alpha1
+kind: S3Bucket
+metadata:
+  labels:
+    app.kubernetes.io/name: dkgosql-s3-operator
+    app.kubernetes.io/managed-by: kustomize
+  name: s3bucket-sample
+spec:
+  # TODO(user): Add fields here
